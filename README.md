@@ -1,7 +1,3 @@
-# bulk-image-metadata-tagger
-Free browser-based bulk image metadata editor. Add title, description, tags, copyright and more to multiple images. Client-side with ZIP export.
-
-
 # Bulk Image Metadata Tagger
 
 A free, open-source, browser-based tool to efficiently add or update metadata across multiple images at once.
@@ -45,6 +41,6 @@ MIT License — feel free to use, modify, and contribute.
 
 ---
 
-Part of the [AIO Tools](https://www.doxlayer.com) collection.
+Part of the [DoxLayer AIO Tools](https://www.doxlayer.com) collection.
 
 If this tool helps you, consider starring the repository ⭐
