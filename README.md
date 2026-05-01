@@ -1,5 +1,7 @@
 # Bulk Image Metadata Tagger
 
+![Bulk Image Metadata Tagger](https://raw.githubusercontent.com/Ill-u/bulk-image-metadata-tagger/refs/heads/main/bulk-image-metadata-tagger-injector-online-tool-fast-batch-exif-iptc-editor.jpg)
+
 A free, open-source, browser-based tool to efficiently add or update metadata across multiple images at once.
 
 All processing runs locally in your browser — **your images never leave your device**.
